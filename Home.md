@@ -1,3 +1,3 @@
 Это вики по приложению "Система обмена валют для онлайн-банка", которое разработалось для учебной практики в колледже.
 
-[Баннер.png](https://github.com/GromZaxar/currency-exchange/blob/main/%D0%91%D0%B0%D0%BD%D0%BD%D0%B5%D1%80.png)
+<img width="1672" height="941" alt="Баннер" src="https://github.com/user-attachments/assets/8a7be383-6e70-46ad-a6f4-c54d7f44a20d" />
