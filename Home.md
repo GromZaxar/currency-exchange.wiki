@@ -1,3 +1,3 @@
 Это вики по приложению "Система обмена валют для онлайн-банка", которое разработалось для учебной практики в колледже.
 
-<img width="1672" height="941" alt="Баннер" src="https://github.com/user-attachments/assets/8a7be383-6e70-46ad-a6f4-c54d7f44a20d" />
+<img width="1672" height="641" alt="Баннер" src="https://github.com/user-attachments/assets/8a7be383-6e70-46ad-a6f4-c54d7f44a20d" />
